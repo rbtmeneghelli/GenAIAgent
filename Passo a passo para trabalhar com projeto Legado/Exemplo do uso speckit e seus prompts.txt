@@ -15,5 +15,6 @@ colar o prompt do arquivo 02. Prompt_Specify
 colar o prompt do arquivo 03. Prompt_Plan
 
 7. Criar o arquivo de tarefa com o comando: speckit-tasks
+pegar prompt do arquivo task.md e passar
 
 8. Criar o arquivo de implementação com o comando: speckit-implement
