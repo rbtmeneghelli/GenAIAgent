@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="../GenAIAgent.API/GenAIAgent.API.csproj" Id="362a678c-1964-4775-aae8-912fda473dd9" />
   <Project Path="GenAiAgent.AI/GenAiAgent.AI.csproj" Id="cca59c41-2181-46b3-b17f-e634ff5ea0e4" />
   <Project Path="GenAiAgent.Core/GenAiAgent.Core.csproj" Id="299dc20b-d992-48a6-a602-d495dc5a5bbf" />
   <Project Path="GenAIAgent.csproj" />

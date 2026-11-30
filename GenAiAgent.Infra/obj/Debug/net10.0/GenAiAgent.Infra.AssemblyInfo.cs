@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GenAiAgent.Infra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81063babb19870b57fd3fc38eb6af070ebc23a94")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7f099bf59b8c2cb001318df60e1f72459c2095f")]
 [assembly: System.Reflection.AssemblyProductAttribute("GenAiAgent.Infra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GenAiAgent.Infra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
