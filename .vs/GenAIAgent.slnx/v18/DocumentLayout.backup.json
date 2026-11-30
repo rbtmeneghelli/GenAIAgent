@@ -3,13 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{362A678C-1964-4775-AAE8-912FDA473DD9}|..\\GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{362A678C-1964-4775-AAE8-912FDA473DD9}|..\\GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent.api\\endpoints\\generateaiendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{362A678C-1964-4775-AAE8-912FDA473DD9}|..\\GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent.api\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{362A678C-1964-4775-AAE8-912FDA473DD9}|..\\GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent.api\\extensions\\openaiextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{362A678C-1964-4775-AAE8-912FDA473DD9}|..\\GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent.api\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,7 +16,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -47,41 +44,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IChatService.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Interfaces\\IChatService.cs",
-              "RelativeDocumentMoniker": "..\\GenAIAgent.API\\Interfaces\\IChatService.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Interfaces\\IChatService.cs",
-              "RelativeToolTip": "..\\GenAIAgent.API\\Interfaces\\IChatService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T20:31:04.682Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OpenAIExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Extensions\\OpenAIExtensions.cs",
-              "RelativeDocumentMoniker": "..\\GenAIAgent.API\\Extensions\\OpenAIExtensions.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Extensions\\OpenAIExtensions.cs",
-              "RelativeToolTip": "..\\GenAIAgent.API\\Extensions\\OpenAIExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T20:25:21.969Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Program.cs",
-              "RelativeDocumentMoniker": "..\\GenAIAgent.API\\Program.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Program.cs",
-              "RelativeToolTip": "..\\GenAIAgent.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Title": "GenerateAiEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Endpoints\\GenerateAiEndpoint.cs",
+              "RelativeDocumentMoniker": "..\\GenAIAgent.API\\Endpoints\\GenerateAiEndpoint.cs",
+              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Endpoints\\GenerateAiEndpoint.cs",
+              "RelativeToolTip": "..\\GenAIAgent.API\\Endpoints\\GenerateAiEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T20:10:58.538Z",
+              "WhenOpened": "2026-11-30T20:52:51.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "..\\GenAIAgent.API\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent.API\\Services\\ChatService.cs",
+              "RelativeToolTip": "..\\GenAIAgent.API\\Services\\ChatService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwBEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T20:37:36.938Z",
               "EditorCaption": ""
             }
           ]

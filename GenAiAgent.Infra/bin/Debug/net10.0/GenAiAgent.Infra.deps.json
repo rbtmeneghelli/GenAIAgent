@@ -16,8 +16,6 @@
           "Microsoft.Agents.AI.OpenAI": "1.25.0",
           "Microsoft.Agents.AI.Workflows": "1.25.0",
           "Microsoft.Extensions.AI": "10.11.0",
-          "Microsoft.Extensions.DependencyInjection": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "Microsoft.ML": "5.0.1",
           "ModelContextProtocol.Core": "2.2.0",
           "OpenTelemetry.Exporter.Console": "1.20.0",
@@ -144,8 +142,6 @@
           "Microsoft.Extensions.AI.Abstractions": "10.11.0",
           "Microsoft.Extensions.AI.Evaluation": "10.10.0",
           "Microsoft.Extensions.Compliance.Abstractions": "10.10.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "Microsoft.Extensions.VectorData.Abstractions": "10.10.0",
           "Microsoft.ML.Tokenizers": "2.0.0"
         },
@@ -175,8 +171,6 @@
           "Microsoft.Extensions.AI.Evaluation": "10.10.0",
           "Microsoft.Extensions.AI.OpenAI": "10.10.1",
           "Microsoft.Extensions.Compliance.Abstractions": "10.10.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "Microsoft.Extensions.VectorData.Abstractions": "10.10.0",
           "Microsoft.ML.Tokenizers": "2.0.0",
           "OpenAI": "2.14.0",
@@ -197,8 +191,6 @@
           "Microsoft.Extensions.AI.Abstractions": "10.11.0",
           "Microsoft.Extensions.AI.Evaluation": "10.10.0",
           "Microsoft.Extensions.Compliance.Abstractions": "10.10.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "Microsoft.Extensions.VectorData.Abstractions": "10.10.0",
           "Microsoft.ML.Tokenizers": "2.0.0",
           "OpenTelemetry.Api": "1.20.0"
@@ -221,9 +213,6 @@
       "Microsoft.Extensions.AI/10.11.0": {
         "dependencies": {
           "Microsoft.Extensions.AI.Abstractions": "10.11.0",
-          "Microsoft.Extensions.Caching.Abstractions": "10.0.13",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "System.Numerics.Tensors": "10.0.13"
         },
         "runtime": {
@@ -264,63 +253,11 @@
           }
         }
       },
-      "Microsoft.Extensions.Caching.Abstractions/10.0.13": {
-        "dependencies": {
-          "Microsoft.Extensions.Primitives": "10.0.13"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504"
-          }
-        }
-      },
       "Microsoft.Extensions.Compliance.Abstractions/10.10.0": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13"
-        },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Compliance.Abstractions.dll": {
             "assemblyVersion": "10.10.0.0",
             "fileVersion": "10.1000.26.45902"
-          }
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection/10.0.13": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504"
-          }
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.13": {
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504"
-          }
-        }
-      },
-      "Microsoft.Extensions.Logging.Abstractions/10.0.13": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504"
-          }
-        }
-      },
-      "Microsoft.Extensions.Primitives/10.0.13": {
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504"
           }
         }
       },
@@ -501,8 +438,7 @@
       },
       "ModelContextProtocol.Core/2.2.0": {
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.11.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13"
+          "Microsoft.Extensions.AI.Abstractions": "10.11.0"
         },
         "runtime": {
           "lib/net10.0/ModelContextProtocol.Core.dll": {
@@ -551,7 +487,6 @@
       },
       "OpenTelemetry.Api.ProviderBuilderExtensions/1.20.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
           "OpenTelemetry.Api": "1.20.0"
         },
         "runtime": {
@@ -607,7 +542,6 @@
       },
       "System.ClientModel/1.15.0": {
         "dependencies": {
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13",
           "System.Memory.Data": "10.0.9"
         },
         "runtime": {
@@ -668,10 +602,7 @@
       "GenAiAgent.AI/1.0.0": {
         "dependencies": {
           "GenAiAgent.Core": "1.0.0",
-          "Microsoft.Agents.AI.OpenAI": "1.25.0",
-          "Microsoft.Extensions.DependencyInjection": "10.0.13",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.13",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.13"
+          "Microsoft.Agents.AI.OpenAI": "1.25.0"
         },
         "runtime": {
           "GenAiAgent.AI.dll": {
@@ -825,47 +756,12 @@
       "path": "microsoft.extensions.ai.openai/10.10.1",
       "hashPath": "microsoft.extensions.ai.openai.10.10.1.nupkg.sha512"
     },
-    "Microsoft.Extensions.Caching.Abstractions/10.0.13": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-UOJqcdNMoFcV/5RUcOlVKq9pPmbrcmbpLx5iYz9QtrmMcWRQzlL5Q/NZRfbPPLNyIEc1HWjjs5Z7nIwqewU1sg==",
-      "path": "microsoft.extensions.caching.abstractions/10.0.13",
-      "hashPath": "microsoft.extensions.caching.abstractions.10.0.13.nupkg.sha512"
-    },
     "Microsoft.Extensions.Compliance.Abstractions/10.10.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-Sh3ujDRJpCMNY4x+43ljCROt4qBOoWfsL8l816RPYZS1S+Tw277r5002rbB15Sh6hFcCT8mGYBO7NtpfSYrQ0Q==",
       "path": "microsoft.extensions.compliance.abstractions/10.10.0",
       "hashPath": "microsoft.extensions.compliance.abstractions.10.10.0.nupkg.sha512"
-    },
-    "Microsoft.Extensions.DependencyInjection/10.0.13": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-4tnWU9vrU/A8NwYe9Z6wvieZ0EBb/uM82LAT+edNhdepOBWREZ7M7mzb941EIDPJaeOFdbVrDd5+7s9e89U6bQ==",
-      "path": "microsoft.extensions.dependencyinjection/10.0.13",
-      "hashPath": "microsoft.extensions.dependencyinjection.10.0.13.nupkg.sha512"
-    },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.13": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-G2GrGWNAPZBsii2F6AU8n+JT2tC1/I0Ml/e9ZyNCgPjf3hZqronP7o0X91aAynCmVeae8KkSIUNXXeXCNRmdVQ==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.13",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.13.nupkg.sha512"
-    },
-    "Microsoft.Extensions.Logging.Abstractions/10.0.13": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-aSZEhEig4fvNiw2zs8Z6NyDlniKtq6YjcF3DyHuqTEHcZ2VKA/6itMPZ+dW+yWABWExlDcQwwdbqX1Rcb7W8WQ==",
-      "path": "microsoft.extensions.logging.abstractions/10.0.13",
-      "hashPath": "microsoft.extensions.logging.abstractions.10.0.13.nupkg.sha512"
-    },
-    "Microsoft.Extensions.Primitives/10.0.13": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-ZjTwxzhiw2TMEzIbUDkMF0dfDB2I4NQgIfKD0ELu9/5Mk+SRGdKZcD0/lvBrRCAPo6KN2r0BW86MRancoyJkoA==",
-      "path": "microsoft.extensions.primitives/10.0.13",
-      "hashPath": "microsoft.extensions.primitives.10.0.13.nupkg.sha512"
     },
     "Microsoft.Extensions.VectorData.Abstractions/10.10.0": {
       "type": "package",
