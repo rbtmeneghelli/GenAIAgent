@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GenAiAgent.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c027f07e6d4470a0dd5e5814f0b1c1bd25dc6062")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b320e77b862da48be8912926ee07c87a3239584")]
 [assembly: System.Reflection.AssemblyProductAttribute("GenAiAgent.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GenAiAgent.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
