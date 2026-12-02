@@ -9,6 +9,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.AddOpenAI();
 builder.Services.AddOpenApi();
 builder.Services.AddSingleton<IChatService, ChatService>();
+builder.Services.AddSingleton<IRecipeService, RecipeService>();
+builder.Services.AddSingleton<IImageService, ImageService>();
 builder.Services.AddAuthorization();
 
 var app = builder.Build();
@@ -23,6 +25,8 @@ app.UseHttpsRedirection();
 
 app.UseAuthorization();
 
-app.MapGenerateAiEndpoint();
+app.MapGenerateAskAiEndpoint();
+app.MapGenerateRecipeAiEndpoint();
+app.MapGenerateImageAiEndpoint();
 
 app.Run();

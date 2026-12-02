@@ -4,7 +4,7 @@ using OpenAI.Chat;
 
 namespace GenAIAgent.API.Services;
 
-public class ChatService : IChatService
+public sealed class ChatService : IChatService
 {
     private readonly OpenAIClient _openAIClient;
     private readonly string _model;
