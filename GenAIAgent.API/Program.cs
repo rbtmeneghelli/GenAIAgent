@@ -35,19 +35,22 @@ builder.Services.AddOpenApi(options =>
     });
 });
 
-builder.Services.AddSingleton<IChatService, ChatService>();
-builder.Services.AddSingleton<IRecipeService, RecipeService>();
-builder.Services.AddSingleton<IImageService, ImageService>();
+builder.Services
+.AddSingleton<IChatService, ChatService>()
+.AddSingleton<IRecipeService, RecipeService>()
+.AddSingleton<IImageService, ImageService>()
+.AddSingleton<ITranscriptionService, TranscriptionService>();
+
 builder.Services.AddAuthorization();
-//builder.Services.AddCors(options => options.AddDefaultPolicy(
-//    builder =>
-//    {
-//        builder
-//        .AllowAnyOrigin()
-//        .AllowAnyMethod()
-//        .AllowAnyHeader();
-//    }
-//));
+builder.Services.AddCors(options => options.AddDefaultPolicy(
+    builder =>
+    {
+        builder
+        .AllowAnyOrigin()
+        .AllowAnyMethod()
+        .AllowAnyHeader();
+    }
+));
 
 var app = builder.Build();
 
@@ -69,7 +72,8 @@ app.UseAuthorization();
 app.MapGenerateAskAiEndpoint();
 app.MapGenerateRecipeAiEndpoint();
 app.MapGenerateImageAiEndpoint();
+app.MapGenerateTranscriptionAiEndpoint();
 
-//app.UseCors();
+app.UseCors();
 
 app.Run();

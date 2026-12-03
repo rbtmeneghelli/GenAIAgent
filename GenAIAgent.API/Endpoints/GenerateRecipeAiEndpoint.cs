@@ -10,7 +10,7 @@ public static class GenerateRecipeAiEndpoint
         var groupRecipeAi = app.MapGroup("/api/GenerateRecipeAi").WithTags("GenerateRecipeAi");
 
         groupRecipeAi.MapGet("/", GetRecipeAsync)
-        .WithName("ask-recipe")
+        .WithName("get-recipe")
         .Produces<string>(StatusCodes.Status200OK, contentType: "application/json")
         .Produces(StatusCodes.Status400BadRequest, responseType: typeof(string), contentType: "application/json");
     }
