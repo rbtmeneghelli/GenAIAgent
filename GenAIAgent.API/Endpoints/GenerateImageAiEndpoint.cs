@@ -15,6 +15,19 @@ public static class GenerateImageAiEndpoint
         .Produces(StatusCodes.Status400BadRequest, responseType: typeof(string), contentType: "application/json");
     }
 
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="iImageService"></param>
+    /// <param name="prompt"></param>
+    /// <param name="quality"></param>
+    /// <param name="n"></param>
+    /// <param name="height"></param>
+    /// <param name="width"></param>
+    /// <param name="cancellationToken"></param>
+    /// <returns>
+    /// Esse metodo retorna uma URL com a imagem
+    /// </returns>
     private static async Task<IResult> GetImageAsync([FromServices] IImageService iImageService, [FromQuery] string prompt, [FromQuery] string quality = "hd", [FromQuery] int n = 1, [FromQuery] int height = 1024, [FromQuery] int width = 1024, CancellationToken cancellationToken = default)
     {
         IEnumerable<string> response = [];
