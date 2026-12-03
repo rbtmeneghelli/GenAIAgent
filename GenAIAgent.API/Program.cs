@@ -7,6 +7,8 @@ using Scalar.AspNetCore;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddOpenAI();
+//builder.AddOpenDeepSeekAI();
+
 builder.Services.AddOpenApi(options =>
 {
     options.AddDocumentTransformer((document, context, _) =>
@@ -36,6 +38,7 @@ builder.Services.AddOpenApi(options =>
 });
 
 builder.Services
+.AddSingleton<IOpenAIService, OpenAIService>()
 .AddSingleton<IChatService, ChatService>()
 .AddSingleton<IRecipeService, RecipeService>()
 .AddSingleton<IImageService, ImageService>()

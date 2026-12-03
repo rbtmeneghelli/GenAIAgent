@@ -8,6 +8,7 @@ public sealed class ImageService : IImageService
 {
     private readonly OpenAIClient _openAIClient;
     private readonly string _model;
+    private readonly IOpenAIService _openAIService;
 
     private GeneratedImageSize GetSize(int height, int width)
     {
@@ -20,10 +21,11 @@ public sealed class ImageService : IImageService
         };
     }
 
-    public ImageService(OpenAIClient openAIClient, IConfiguration configuration)
+    public ImageService(IOpenAIService openAIService)
     {
-        _openAIClient = openAIClient;
-        _model = configuration["OpenAi:ImageModel"] ?? "dall-e-3";
+        _openAIService = openAIService;
+        _openAIClient = _openAIService.GetOpenAIClient();
+        _model = _openAIService.GetOpenAIImage();
     }
 
     public async Task<IEnumerable<string>> GenerateImage(string prompt, string quality = "hd", int n = 1, int height = 1024, int width = 1024, CancellationToken cancellationToken = default)

@@ -15,11 +15,12 @@ public static class GenerateTranscriptionAiEndpoint
         .Produces(StatusCodes.Status400BadRequest, responseType: typeof(string), contentType: "application/json");
     }
 
-    private static async Task<IResult> GetTranscriptionAsync([FromServices] ITranscriptionService iTranscriptionService, [FromForm] IFormFile formFile, CancellationToken cancellationToken = default)
+    private static async Task<IResult> GetTranscriptionAsync([FromServices] ITranscriptionService iTranscriptionService, [FromForm] IFormFile file, CancellationToken cancellationToken = default)
     {
-        string response = string.Empty;
+        if (file is null || file.Length == 0)
+            return Results.BadRequest("No file uploaded or file is empty!");
 
-        response = await iTranscriptionService.TranscribeAudioAsync(formFile, cancellationToken);
+        var response = await iTranscriptionService.TranscribeAudioAsync(file, cancellationToken);
 
         return Results.Ok(response);
     }

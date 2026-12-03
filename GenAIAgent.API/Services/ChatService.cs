@@ -8,11 +8,13 @@ public sealed class ChatService : IChatService
 {
     private readonly OpenAIClient _openAIClient;
     private readonly string _model;
+    private readonly IOpenAIService _openAIService;
 
-    public ChatService(OpenAIClient openAIClient, IConfiguration configuration)
+    public ChatService(IOpenAIService openAIService)
     {
-        _openAIClient = openAIClient;
-        _model = configuration["OpenAi:ChatModel"] ?? "gpt-4o";
+        _openAIService = openAIService;
+        _openAIClient = _openAIService.GetOpenAIClient();
+        _model = _openAIService.GetOpenAIChat();
     }
 
     public async Task<string> GetResponseAsync(string prompt)

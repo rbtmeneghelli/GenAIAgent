@@ -8,11 +8,13 @@ public sealed class TranscriptionService : ITranscriptionService
 {
     private readonly OpenAIClient _openAIClient;
     private readonly string _model;
+    private readonly IOpenAIService _openAIService;
 
-    public TranscriptionService(OpenAIClient openAIClient, IConfiguration configuration)
+    public TranscriptionService(IOpenAIService openAIService)
     {
-        _openAIClient = openAIClient;
-        _model = configuration["OpenAi:ChatModel"] ?? "whisper-1";
+        _openAIService = openAIService;
+        _openAIClient = _openAIService.GetOpenAIClient();
+        _model = _openAIService.GetOpenAIAudio();
     }
 
     public async Task<string> TranscribeAudioAsync(IFormFile file, CancellationToken cancellationToken = default)

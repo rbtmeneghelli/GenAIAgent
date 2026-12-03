@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\endpoints\\generatetranscriptionaiendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\endpoints\\generatetranscriptionaiendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\services\\transcriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\services\\transcriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\endpoints\\generaterecipeaiendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\endpoints\\generaterecipeaiendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|c:\\users\\r.grigoragi\\documents\\projetos\\genaiagent\\genaiagent.api\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2528DA65-9BEF-9EE6-1C0E-4B1480D5F93E}|GenAIAgent.API\\GenAIAgent.API.csproj|solutionrelative:genaiagent.api\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,21 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TranscriptionService.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\TranscriptionService.cs",
-              "RelativeDocumentMoniker": "GenAIAgent.API\\Services\\TranscriptionService.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\TranscriptionService.cs",
-              "RelativeToolTip": "GenAIAgent.API\\Services\\TranscriptionService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:25:23.022Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -63,28 +50,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GenerateTranscriptionAiEndpoint.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Endpoints\\GenerateTranscriptionAiEndpoint.cs",
-              "RelativeDocumentMoniker": "GenAIAgent.API\\Endpoints\\GenerateTranscriptionAiEndpoint.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Endpoints\\GenerateTranscriptionAiEndpoint.cs",
-              "RelativeToolTip": "GenAIAgent.API\\Endpoints\\GenerateTranscriptionAiEndpoint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "GenAIAgent.API\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\ChatService.cs",
+              "RelativeToolTip": "GenAIAgent.API\\Services\\ChatService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAWwA4AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:23:12.114Z",
+              "WhenOpened": "2026-12-03T20:49:38.811Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "GenerateRecipeAiEndpoint.cs",
-              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Endpoints\\GenerateRecipeAiEndpoint.cs",
-              "RelativeDocumentMoniker": "GenAIAgent.API\\Endpoints\\GenerateRecipeAiEndpoint.cs",
-              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Endpoints\\GenerateRecipeAiEndpoint.cs",
-              "RelativeToolTip": "GenAIAgent.API\\Endpoints\\GenerateRecipeAiEndpoint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\ImageService.cs",
+              "RelativeDocumentMoniker": "GenAIAgent.API\\Services\\ImageService.cs",
+              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Services\\ImageService.cs",
+              "RelativeToolTip": "GenAIAgent.API\\Services\\ImageService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIAywBsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:22:48.953Z",
+              "WhenOpened": "2026-12-03T20:49:31.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Program.cs",
+              "RelativeDocumentMoniker": "GenAIAgent.API\\Program.cs",
+              "ToolTip": "C:\\Users\\r.grigoragi\\Documents\\Projetos\\GenAIAgent\\GenAIAgent.API\\Program.cs",
+              "RelativeToolTip": "GenAIAgent.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:48:53.595Z",
               "EditorCaption": ""
             }
           ]

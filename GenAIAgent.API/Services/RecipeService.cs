@@ -8,11 +8,13 @@ public sealed class RecipeService : IRecipeService
 {
     private readonly OpenAIClient _openAIClient;
     private readonly string _model;
+    private readonly IOpenAIService _openAIService;
 
-    public RecipeService(OpenAIClient openAIClient, IConfiguration configuration)
+    public RecipeService(IOpenAIService openAIService)
     {
-        _openAIClient = openAIClient;
-        _model = configuration["OpenAi:ChatModel"] ?? "gpt-4o";
+        _openAIService = openAIService;
+        _openAIClient = _openAIService.GetOpenAIClient();
+        _model = _openAIService.GetOpenAIRecipe();
     }
 
     public async Task<string> GetRecipeAsync(
